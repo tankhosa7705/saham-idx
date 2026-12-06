@@ -2,80 +2,80 @@
   "XAUUSD": {
     "signal": "HOLD",
     "price_usd_oz": 3783.300048828125,
-    "price_idr_gram": 2238099.278166042,
-    "last_check": "2026-12-06 13:01"
+    "price_idr_gram": 2239923.815621069,
+    "last_check": "2026-12-06 21:40"
   },
   "AAPL": {
     "signal": "HOLD",
     "price_usd": 345.8699951171875,
-    "price_idr": 6364007.91015625,
-    "last_check": "2026-12-06 13:01"
+    "price_idr": 6369195.960083008,
+    "last_check": "2026-12-06 21:40"
   },
   "MSFT": {
     "signal": "HOLD",
     "price_usd": 450.0,
-    "price_idr": 8280000.0,
-    "last_check": "2026-12-06 13:01"
+    "price_idr": 8286750.0,
+    "last_check": "2026-12-06 21:40"
   },
   "NVDA": {
     "signal": "HOLD",
     "price_usd": 138.80999755859375,
-    "price_idr": 2554103.955078125,
-    "last_check": "2026-12-06 13:01"
+    "price_idr": 2556186.105041504,
+    "last_check": "2026-12-06 21:40"
   },
   "AMZN": {
     "signal": "HOLD",
     "price_usd": 254.52000427246094,
-    "price_idr": 4683168.078613281,
-    "last_check": "2026-12-06 13:01"
+    "price_idr": 4686985.878677368,
+    "last_check": "2026-12-06 21:40"
   },
   "GOOGL": {
     "signal": "HOLD",
     "price_usd": 285.3900146484375,
-    "price_idr": 5251176.26953125,
-    "last_check": "2026-12-06 13:01"
+    "price_idr": 5255457.119750977,
+    "last_check": "2026-12-06 21:40"
   },
   "META": {
     "signal": "HOLD",
     "price_usd": 625.7000122070312,
-    "price_idr": 11512880.224609375,
-    "last_check": "2026-12-06 13:01"
+    "price_idr": 11522265.72479248,
+    "last_check": "2026-12-06 21:40"
   },
   "TSLA": {
     "signal": "BUY",
     "price_usd": 410.6499938964844,
-    "price_idr": 7555959.8876953125,
-    "last_check": "2026-12-06 13:01"
+    "price_idr": 7562119.63760376,
+    "last_check": "2026-12-06 21:40"
   },
   "BTC": {
     "signal": "HOLD",
-    "price_usd": 46506.09951186366,
-    "price_idr": 855712231.0182912,
-    "last_check": "2026-12-06 13:01"
+    "price_usd": 46702.78934995391,
+    "price_idr": 860031865.8794013,
+    "last_check": "2026-12-06 21:40"
   },
   "ETH": {
     "signal": "HOLD",
-    "price_usd": 1434.8651478869892,
-    "price_idr": 26401518.721120603,
-    "last_check": "2026-12-06 13:01"
+    "price_usd": 1444.4085134647864,
+    "price_idr": 26598782.77545404,
+    "last_check": "2026-12-06 21:40"
   },
   "SOL": {
     "signal": "SELL",
-    "price_usd": 61.47087188131337,
-    "price_idr": 1131064.042616166,
-    "last_check": "2026-12-06 13:01"
+    "price_usd": 61.864474755419785,
+    "price_idr": 1139234.3026210554,
+    "last_check": "2026-12-06 21:40"
   },
   "BNB": {
     "signal": "HOLD",
-    "price_usd": 457.0728463135218,
-    "price_idr": 8410140.3721688,
-    "last_check": "2026-12-06 13:01"
+    "price_usd": 462.150140952001,
+    "price_idr": 8510494.845631098,
+    "last_check": "2026-12-06 21:40"
   },
   "ADA": {
-    "signal": "HOLD",
-    "price_usd": 0.1274356627752567,
-    "price_idr": 2344.816195064723,
-    "last_check": "2026-12-06 13:01"
+    "signal": "SELL",
+    "price_usd": 0.1289342345097755,
+    "price_idr": 2374.323928497516,
+    "last_check": "2026-12-06 21:40"
   },
   "AVAX": {
     "signal": "HOLD",
