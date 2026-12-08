@@ -1,102 +1,102 @@
 {
   "BBCA": {
     "signal": "BUY",
-    "price": 6100.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 6050.0,
+    "last_check": "2026-12-08 09:33"
   },
   "BBRI": {
-    "signal": "BUY",
-    "price": 3100.0,
-    "last_check": "2026-12-07 18:15"
+    "signal": "HOLD",
+    "price": 3020.0,
+    "last_check": "2026-12-08 09:33"
   },
   "BMRI": {
-    "signal": "BUY",
-    "price": 4000.0,
-    "last_check": "2026-12-07 18:15"
+    "signal": "HOLD",
+    "price": 3960.0,
+    "last_check": "2026-12-08 09:33"
   },
   "TLKM": {
     "signal": "HOLD",
-    "price": 2120.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 2110.0,
+    "last_check": "2026-12-08 09:33"
   },
   "ASII": {
     "signal": "HOLD",
-    "price": 5700.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 5675.0,
+    "last_check": "2026-12-08 09:33"
   },
   "UNVR": {
     "signal": "BUY",
-    "price": 1665.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 1610.0,
+    "last_check": "2026-12-08 09:33"
   },
   "KLBF": {
     "signal": "HOLD",
-    "price": 775.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 785.0,
+    "last_check": "2026-12-08 09:33"
   },
   "ADRO": {
-    "signal": "HOLD",
-    "price": 2600.0,
-    "last_check": "2026-12-07 18:15"
+    "signal": "BUY",
+    "price": 2590.0,
+    "last_check": "2026-12-08 09:33"
   },
   "PTBA": {
     "signal": "HOLD",
-    "price": 3160.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 3100.0,
+    "last_check": "2026-12-08 09:33"
   },
   "ANTM": {
     "signal": "HOLD",
-    "price": 2770.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 2760.0,
+    "last_check": "2026-12-08 09:33"
   },
   "BBNI": {
-    "signal": "BUY",
-    "price": 3640.0,
-    "last_check": "2026-12-07 18:15"
+    "signal": "HOLD",
+    "price": 3580.0,
+    "last_check": "2026-12-08 09:33"
   },
   "BRIS": {
-    "signal": "HOLD",
-    "price": 1130.0,
-    "last_check": "2026-12-07 18:15"
+    "signal": "SELL",
+    "price": 1125.0,
+    "last_check": "2026-12-08 09:33"
   },
   "PGAS": {
     "signal": "HOLD",
-    "price": 1605.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 1625.0,
+    "last_check": "2026-12-08 09:33"
   },
   "BSDE": {
     "signal": "HOLD",
-    "price": 418.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 402.0,
+    "last_check": "2026-12-08 09:33"
   },
   "JPFA": {
     "signal": "HOLD",
-    "price": 1440.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 1385.0,
+    "last_check": "2026-12-08 09:33"
   },
   "MDKA": {
     "signal": "HOLD",
-    "price": 2010.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 2020.0,
+    "last_check": "2026-12-08 09:33"
   },
   "INCO": {
     "signal": "HOLD",
-    "price": 3670.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 3570.0,
+    "last_check": "2026-12-08 09:33"
   },
   "TOWR": {
     "signal": "HOLD",
     "price": 368.0,
-    "last_check": "2026-12-07 18:15"
+    "last_check": "2026-12-08 09:33"
   },
   "ISAT": {
     "signal": "HOLD",
-    "price": 1430.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 1410.0,
+    "last_check": "2026-12-08 09:33"
   },
   "MAPI": {
     "signal": "HOLD",
-    "price": 1045.0,
-    "last_check": "2026-12-07 18:15"
+    "price": 1025.0,
+    "last_check": "2026-12-08 09:33"
   }
 }
